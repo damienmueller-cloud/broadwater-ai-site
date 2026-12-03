@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://broadwaterai.com.au/sitemap.xml
