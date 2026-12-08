@@ -428,3 +428,51 @@ html.js-reveal .reveal{transition-delay:var(--d,0s)}
 .industries li:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(16,37,58,.12)}
 .industries .ic{width:2rem;height:2rem;color:var(--primary)}
 @media (prefers-reduced-motion:reduce){.industries li:hover{transform:none}}
+
+/* ===== DRAFT: daily goal accountability page (branch daily-accountability-draft) ===== */
+.da-phones{display:grid;grid-template-columns:1fr;gap:28px;justify-items:center}
+@media (min-width:700px){.da-phones{grid-template-columns:1fr 1fr;gap:32px}}
+.da-phone{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.da-cap{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--primary);text-transform:uppercase;letter-spacing:.06em;font-size:.85rem}
+.phone-sm{width:270px;height:470px}
+.da-thread{margin:26px 0 4px;text-align:center;font-weight:800;font-size:.85rem;color:var(--muted)}
+.da-call{padding-top:34px!important}
+.da-call .pm-avatar{display:grid;place-items:center}
+.da-call .pm-avatar .ic{width:26px;height:26px}
+.da-example{text-align:center;margin:18px 0 0}
+.da-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:14px;counter-reset:da}
+@media (min-width:760px){.da-steps{grid-template-columns:repeat(3,1fr)}}
+.da-steps li{counter-increment:da;position:relative;text-align:center;padding:26px 18px 20px}
+.da-steps li::before{content:counter(da);position:absolute;top:-14px;left:50%;margin-left:-16px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+.da-steps h3{margin:.5em 0 .2em}
+.da-ic{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:16px;background:#eaf4f8;color:var(--primary)}
+.da-ic .ic{width:28px;height:28px}
+.da-know .card h3{margin:.6em 0 .3em}
+.da-safe{border-top:4px solid var(--primary)}
+.da-method{text-align:center;margin:26px auto 0;max-width:40em;font-weight:700;color:var(--ink)}
+.da-disclaimer{margin:24px auto 0;max-width:44em;text-align:center;padding:14px 18px;border-radius:10px;background:var(--soft);border-left:4px solid var(--accent)}
+.da-price-wrap{display:flex;justify-content:center}
+.da-price{text-align:center;min-width:min(100%,340px);padding:28px 36px}
+.da-price .cta-row{justify-content:center;margin-bottom:0}
+.da-enquire{font-size:2.2rem;font-weight:800;color:var(--primary);margin:0}
+.da-free-pill{display:inline-flex;align-items:center;gap:8px;margin:.4em 0 0;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700}
+.da-free-pill span{background:#fff;color:var(--primary);border-radius:999px;padding:2px 12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:.85rem}
+.da-head .btn-outline.da-support{background:transparent;color:#fff;border-color:#fff}
+.da-price-note{margin:.2em 0 0;color:var(--muted);font-weight:600}
+.da-home{background:linear-gradient(120deg,#fff4ec 0%,#fde8d8 45%,#d5edf3 100%);border-top:4px solid var(--accent);border-bottom:1px solid var(--line)}
+.da-home-in{display:grid;grid-template-columns:auto 1fr;gap:16px 18px;align-items:center;padding-top:24px;padding-bottom:24px}
+.da-home-badge{width:84px;height:84px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(184,69,10,.28);transform:rotate(-8deg)}
+.da-home-badge span{font-size:1.45rem;font-weight:900;letter-spacing:.02em;text-transform:uppercase}
+.da-home-eyebrow{display:flex;align-items:center;gap:7px;margin:0 0 .3em;font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--accent)}
+.da-home-copy h2{font-size:clamp(1.35rem,3.4vw,1.9rem);margin:0 0 .3em}
+.da-home-copy p:last-child{margin:0;color:#2c4254}
+.da-home-cta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.da-home-cta .btn{flex:1 1 200px}
+@media (min-width:900px){
+  .da-home-in{grid-template-columns:auto 1fr auto;gap:28px;padding-top:30px;padding-bottom:30px}
+  .da-home-badge{width:104px;height:104px}
+  .da-home-badge span{font-size:1.8rem}
+  .da-home-cta{grid-column:auto;flex-direction:column;min-width:250px}
+  .da-home-cta .btn{flex:none}
+}
+.da-tag-free{display:inline-block;vertical-align:middle;margin-left:6px;padding:1px 9px;border-radius:999px;background:var(--accent);color:#fff;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
