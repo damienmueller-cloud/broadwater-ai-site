@@ -481,3 +481,6 @@ html.js-reveal .reveal{transition-delay:var(--d,0s)}
 @media (max-width:820px){
   body.has-sticky-cta:has(.da-head){padding-bottom:calc(54px + 12px + 16px + env(safe-area-inset-bottom, 0px))}
 }
+
+/* /daily-goal-accountability/ only: hide the mobile sticky button; the hero keeps its own "Register your interest" button. */
+body.has-sticky-cta:has(.da-head) .sticky-demo{display:none}
