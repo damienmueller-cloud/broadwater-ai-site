@@ -476,3 +476,8 @@ html.js-reveal .reveal{transition-delay:var(--d,0s)}
   .da-home-cta .btn{flex:none}
 }
 .da-tag-free{display:inline-block;vertical-align:middle;margin-left:6px;padding:1px 9px;border-radius:999px;background:var(--accent);color:#fff;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+
+/* /daily-goal-accountability/ only: keep the end of the page clear of the mobile sticky "Register your interest" button (button height ~54px + 12px gap + 16px). */
+@media (max-width:820px){
+  body.has-sticky-cta:has(.da-head){padding-bottom:calc(54px + 12px + 16px + env(safe-area-inset-bottom, 0px))}
+}
